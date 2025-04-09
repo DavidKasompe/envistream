@@ -39,7 +39,7 @@ const AnimeAZList: React.FC = () => {
           A-Z Anime List
         </Typography>
 
-        {/* Letter Navigation */}
+        {}
         <Box
           sx={{
             mb: 4,

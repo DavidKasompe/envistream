@@ -172,7 +172,7 @@ const MangaPage: React.FC = () => {
 
   const fetchMangaData = async () => {
     try {
-      // In a real application, these would be API calls
+      
       setPopularManga(mockManga);
       setBestRatedManga(mockManga.filter(m => m.rating >= 4.8));
       setNewManga(mockManga.filter(m => m.is_new));
@@ -189,7 +189,7 @@ const MangaPage: React.FC = () => {
 
     setLoading(true);
     try {
-      // Simulate API search with mock data
+      
       const results = mockManga.filter(manga =>
         manga.title.toLowerCase().includes(value.toLowerCase()) ||
         manga.description.toLowerCase().includes(value.toLowerCase())

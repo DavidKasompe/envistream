@@ -62,13 +62,13 @@ const AnimeDetails = () => {
         title: "The Slave Girl",
         thumbnail: fallbackImages.thumbnail,
       },
-      // Add more episodes as needed
+      
     ],
   });
 
   return (
     <Box>
-      {/* Banner Section */}
+      {}
       <Box
         sx={{
           height: "70vh",
@@ -121,7 +121,7 @@ const AnimeDetails = () => {
                     />
                   ))}
                 </Box>
-                <Box sx={{ display: "flex", alignItems: "center", mb: 2 }}>
+                <Box sx={{display: "flex", alignItems: "center", mb: 2 }}>
                   <Rating value={anime.rating} readOnly precision={0.5} />
                   <Typography variant="body2" sx={{ ml: 1 }}>
                     {anime.rating}/5
@@ -160,7 +160,7 @@ const AnimeDetails = () => {
         </Container>
       </Box>
 
-      {/* Episodes Section */}
+      {}
       <Container sx={{ mt: 4 }}>
         <Typography variant="h4" gutterBottom>
           Episodes

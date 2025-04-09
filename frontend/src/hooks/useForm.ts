@@ -23,7 +23,7 @@ export function useForm<T extends Record<string, any>>({
       ...prev,
       [name]: e.target.value,
     }));
-    // Clear error when field is modified
+    
     if (errors[name]) {
       setErrors((prev) => ({
         ...prev,
@@ -37,12 +37,12 @@ export function useForm<T extends Record<string, any>>({
     setLoading(true);
 
     try {
-      // Validate form data
+     
       const validData = schema.parse(values);
       await onSubmit(validData);
     } catch (error) {
       if (error instanceof z.ZodError) {
-        // Transform Zod errors into a more usable format
+        
         const formattedErrors: Partial<Record<keyof T, string>> = {};
         error.errors.forEach((err) => {
           const path = err.path[0] as keyof T;

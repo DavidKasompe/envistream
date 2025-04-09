@@ -177,7 +177,7 @@ const WatchAnime = () => {
 
   return (
     <Box sx={{ bgcolor: "background.default", minHeight: "100vh" }}>
-      {/* Video Player Section */}
+      {}
       <Box sx={{ position: "relative", width: "100%", paddingTop: "56.25%" }}>
         <Box
           component="video"
@@ -195,7 +195,7 @@ const WatchAnime = () => {
           }}
         />
 
-        {/* Video Controls */}
+        {}
         <Paper
           sx={{
             position: "absolute",
@@ -206,7 +206,7 @@ const WatchAnime = () => {
             p: 1,
           }}
         >
-          {/* Progress Bar */}
+          {}
           <Slider
             value={currentTime}
             min={0}
@@ -215,7 +215,7 @@ const WatchAnime = () => {
             sx={{ width: "100%", mb: 1 }}
           />
 
-          {/* Control Buttons */}
+          
           <Stack direction="row" spacing={2} alignItems="center">
             <IconButton onClick={handlePlayPause} color="primary">
               {isPlaying ? <Pause /> : <PlayArrow />}
@@ -241,7 +241,7 @@ const WatchAnime = () => {
 
             <Box sx={{ flexGrow: 1 }} />
 
-            {/* Quality Selection */}
+            
             <Box sx={{ minWidth: 100 }}>
               <select
                 value={selectedQuality}
@@ -265,7 +265,7 @@ const WatchAnime = () => {
         </Paper>
       </Box>
 
-      {/* Episode List */}
+      
       <Grid container spacing={2} sx={{ mt: 4, px: 2 }}>
         <Grid item xs={12}>
           <Typography variant="h5" gutterBottom>

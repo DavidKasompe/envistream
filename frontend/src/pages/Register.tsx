@@ -44,7 +44,7 @@ const Register = () => {
       confirmPassword: "",
     };
 
-    // Username validation
+    
     if (!formData.username) {
       errors.username = "Username is required";
       isValid = false;
@@ -53,7 +53,6 @@ const Register = () => {
       isValid = false;
     }
 
-    // Email validation
     if (!formData.email) {
       errors.email = "Email is required";
       isValid = false;
@@ -62,7 +61,7 @@ const Register = () => {
       isValid = false;
     }
 
-    // Password validation
+    
     if (!formData.password) {
       errors.password = "Password is required";
       isValid = false;
@@ -71,7 +70,7 @@ const Register = () => {
       isValid = false;
     }
 
-    // Confirm password validation
+    
     if (!formData.confirmPassword) {
       errors.confirmPassword = "Please confirm your password";
       isValid = false;
@@ -95,7 +94,7 @@ const Register = () => {
       await register(formData);
       navigate("/");
     } catch (error) {
-      // Error is handled by the AuthContext
+      
     }
   };
 
@@ -105,7 +104,7 @@ const Register = () => {
       ...prev,
       [name]: value,
     }));
-    // Clear error when user starts typing
+    
     if (formErrors[name as keyof typeof formErrors]) {
       setFormErrors((prev) => ({
         ...prev,

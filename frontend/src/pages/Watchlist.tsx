@@ -46,7 +46,7 @@ export default function Watchlist() {
       await axios.post(`/api/anime/${animeId}/update_progress/`, {
         status: newStatus,
       });
-      // Refresh the watchlist
+      
       const response = await axios.get(
         `/api/anime/watchlist/?page=${currentPage}`
       );

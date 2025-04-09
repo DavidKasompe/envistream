@@ -294,8 +294,7 @@ const AnimeSlideshow = ({ items }: { items: Anime[] }) => {
   useEffect(() => {
     const timer = setInterval(() => {
       setCurrentIndex((prev) => (prev + 1) % items.length);
-    }, 5000); // Change slide every 5 seconds
-
+    }, 5000); 
     return () => clearInterval(timer);
   }, [items.length]);
 
@@ -328,10 +327,9 @@ const AnimeSlideshow = ({ items }: { items: Anime[] }) => {
         shareLink = `https://wa.me/?text=${shareText}%20${shareUrl}`;
         break;
       case "instagram":
-        // Instagram doesn't support direct sharing via URL
-        // We'll copy the link to clipboard instead
+        
         navigator.clipboard.writeText(window.location.href);
-        // You might want to show a snackbar notification here
+        
         return;
       default:
         return;
@@ -483,7 +481,7 @@ const AnimeSlideshow = ({ items }: { items: Anime[] }) => {
         </motion.div>
       </AnimatePresence>
 
-      {/* Social Share Buttons */}
+      {}
       <Box
         sx={{
           position: "absolute",
@@ -552,7 +550,7 @@ const AnimeSlideshow = ({ items }: { items: Anime[] }) => {
         </Tooltip>
       </Box>
 
-      {/* Navigation Arrows */}
+      {}
       <IconButton
         onClick={handlePrev}
         sx={{
@@ -584,7 +582,7 @@ const AnimeSlideshow = ({ items }: { items: Anime[] }) => {
         <NavigateNext />
       </IconButton>
 
-      {/* Slide Indicators */}
+      {}
       <Box
         sx={{
           position: "absolute",
@@ -646,7 +644,7 @@ const Home = () => {
   }, []);
 
   const handleFilterChange = (filterType: string, value: string) => {
-    // Handle filter changes here
+    
     console.log(`Filter changed: ${filterType} = ${value}`);
   };
 

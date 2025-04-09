@@ -32,7 +32,7 @@ const Dashboard = () => {
   const { user } = useAuth();
   const navigate = useNavigate();
 
-  // Fetch user's watch history
+  
   const { data: watchHistory = [] } = useQuery<WatchHistoryItem[]>({
     queryKey: ['watchHistory'],
     queryFn: async () => {
@@ -41,7 +41,7 @@ const Dashboard = () => {
     }
   });
 
-  // Fetch user's recommended anime
+ 
   const { data: recommendations = [] } = useQuery<AnimeRecommendation[]>({
     queryKey: ['recommendations'],
     queryFn: async () => {
@@ -65,7 +65,7 @@ const Dashboard = () => {
       </Typography>
 
       <Grid container spacing={3}>
-        {/* Continue Watching Section */}
+        {}
         <Grid item xs={12}>
           <Typography variant="h5" gutterBottom sx={{ mt: 2 }}>
             Continue Watching
@@ -108,7 +108,7 @@ const Dashboard = () => {
           </Grid>
         </Grid>
 
-        {/* Recommended Anime Section */}
+        {}
         <Grid item xs={12}>
           <Typography variant="h5" gutterBottom sx={{ mt: 2 }}>
             Recommended for You
@@ -151,7 +151,7 @@ const Dashboard = () => {
           </Grid>
         </Grid>
 
-        {/* User Stats Section */}
+        {}
         <Grid item xs={12}>
           <Typography variant="h5" gutterBottom sx={{ mt: 2 }}>
             Your Stats

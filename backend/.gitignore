@@ -60,3 +60,7 @@ celerybeat.pid
 # React build files (if serving from Django)
 frontend/build/
 static/
+
+#TASK
+TASK.md
+

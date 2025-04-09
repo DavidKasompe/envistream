@@ -39,7 +39,7 @@ const AdminDashboard = () => {
   const [openDialog, setOpenDialog] = useState(false);
   const [selectedAnime, setSelectedAnime] = useState<AnimeItem | null>(null);
 
-  // Mock data - replace with actual API calls
+  
   const [animeList, setAnimeList] = useState<AnimeItem[]>([
     { id: 1, title: "Naruto", status: "Completed", episodes: 220 },
     { id: 2, title: "One Piece", status: "Ongoing", episodes: 1000 },
@@ -56,12 +56,12 @@ const AdminDashboard = () => {
   };
 
   const handleDeleteAnime = (animeId: number) => {
-    // TODO: Implement actual delete API call
+    
     setAnimeList(animeList.filter((anime) => anime.id !== animeId));
   };
 
   const handleSaveAnime = () => {
-    // TODO: Implement actual save/update API call
+    
     setOpenDialog(false);
   };
 
@@ -77,7 +77,7 @@ const AdminDashboard = () => {
       </Box>
 
       <Grid container spacing={3}>
-        {/* Statistics Cards */}
+        {}
         <Grid item xs={12} sm={6} md={3}>
           <Card>
             <CardContent>
@@ -119,7 +119,7 @@ const AdminDashboard = () => {
           </Card>
         </Grid>
 
-        {/* Anime Management */}
+        {}
         <Grid item xs={12}>
           <Paper sx={{ p: 2 }}>
             <Box
@@ -168,7 +168,7 @@ const AdminDashboard = () => {
         </Grid>
       </Grid>
 
-      {/* Add/Edit Anime Dialog */}
+      {}
       <Dialog open={openDialog} onClose={() => setOpenDialog(false)}>
         <DialogTitle>
           {selectedAnime ? "Edit Anime" : "Add New Anime"}

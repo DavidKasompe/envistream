@@ -48,7 +48,7 @@ const TabPanel = (props: TabPanelProps) => {
   );
 };
 
-// Mock data - replace with API calls
+
 const TRENDING_DATA = {
   daily: [
     {
@@ -58,7 +58,7 @@ const TRENDING_DATA = {
       rating: 4.9,
       genres: ["Action", "Supernatural"],
       views: 125000,
-      trend: 15, // Percentage increase
+      trend: 15, 
       episodes: 26,
     },
     {
@@ -71,7 +71,7 @@ const TRENDING_DATA = {
       trend: 12,
       episodes: 24,
     },
-    // Add more daily trending anime
+    
   ],
   weekly: [
     {
@@ -84,7 +84,7 @@ const TRENDING_DATA = {
       trend: 25,
       episodes: 25,
     },
-    // Add more weekly trending anime
+    
   ],
   monthly: [
     {
@@ -97,7 +97,7 @@ const TRENDING_DATA = {
       trend: 8,
       episodes: 1000,
     },
-    // Add more monthly trending anime
+    
   ],
 };
 
@@ -108,7 +108,7 @@ const Trending = () => {
   const [favorites, setFavorites] = useState<number[]>([]);
 
   useEffect(() => {
-    // Simulate loading
+    
     const timer = setTimeout(() => setLoading(false), 1500);
     return () => clearTimeout(timer);
   }, []);
@@ -158,7 +158,7 @@ const Trending = () => {
       }}
     >
       <Container sx={{ py: 6 }}>
-        {/* Header */}
+        {}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -202,7 +202,7 @@ const Trending = () => {
           </Box>
         </motion.div>
 
-        {/* Tabs */}
+        {}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -287,7 +287,7 @@ const Trending = () => {
           </Box>
         </motion.div>
 
-        {/* Content */}
+        {}
         <AnimatePresence mode="wait">
           {loading ? (
             <Grid container spacing={3}>

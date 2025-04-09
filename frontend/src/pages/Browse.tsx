@@ -108,9 +108,8 @@ export default function Browse() {
           "linear-gradient(180deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 100%)",
       }}
     >
-      <Container sx={{ py: 6 }}>
-        {/* Header */}
-        <motion.div
+      <Container sx={{ py: 6 }}>   
+         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
@@ -145,7 +144,7 @@ export default function Browse() {
           </Box>
         </motion.div>
 
-        {/* Search and Filter Section */}
+        {}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -192,7 +191,7 @@ export default function Browse() {
           </Box>
         </motion.div>
 
-        {/* Genre Filter */}
+        {}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -204,7 +203,7 @@ export default function Browse() {
           />
         </motion.div>
 
-        {/* Results */}
+        {}
         <AnimatePresence mode="wait">
           {loading ? (
             <Grid container spacing={3}>
@@ -249,7 +248,6 @@ export default function Browse() {
           )}
         </AnimatePresence>
 
-        {/* Pagination */}
         {!loading && (
           <Box
             sx={{
@@ -266,7 +264,7 @@ export default function Browse() {
           </Box>
         )}
 
-        {/* No Results */}
+        {}
         {!loading && animeList.length === 0 && (
           <Box
             sx={{

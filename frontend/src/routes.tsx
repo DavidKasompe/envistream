@@ -2,7 +2,7 @@ import { Routes, Route } from "react-router-dom";
 import NavBar from "./components/NavBar";
 import ProtectedRoute from "./components/ProtectedRoute";
 
-// Import pages
+
 import Home from "./pages/Home";
 import Browse from "./pages/Browse";
 import AnimeDetails from "./pages/AnimeDetails";
@@ -37,7 +37,7 @@ const AppRoutes = () => {
           <Route path="/register" element={<Register />} />
           <Route path="/admin/login" element={<AdminLogin />} />
 
-          {/* Protected Routes */}
+          
           <Route
             path="/dashboard"
             element={

@@ -13,7 +13,7 @@ export const authService = {
         localStorage.setItem('token', tokenResponse.data.access);
         localStorage.setItem('refreshToken', tokenResponse.data.refresh);
         
-        // Get user profile
+        
         const userResponse = await api.get('/auth/user/');
         
         return {
@@ -46,7 +46,7 @@ export const authService = {
 
   async register(data: RegisterFormData): Promise<AuthResponse> {
     try {
-      // Map frontend form data to backend expected format
+      
       const registerData = {
         email: data.email,
         password: data.password,
@@ -63,7 +63,7 @@ export const authService = {
       return response.data;
     } catch (error: any) {
       if (error.response?.data) {
-        // Transform backend errors to match frontend field names
+        
         const transformedErrors: any = {};
         if (error.response.data.password) {
           transformedErrors.password = error.response.data.password;
@@ -115,7 +115,7 @@ export const authService = {
     try {
       const refreshToken = localStorage.getItem('refreshToken');
       if (refreshToken) {
-        // Blacklist the refresh token
+        
         api.post('/auth/token/blacklist/', {
           refresh: refreshToken
         });

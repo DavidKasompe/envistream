@@ -37,7 +37,7 @@ const AdminLogin = () => {
       password: "",
     };
 
-    // Email validation
+    
     if (!formData.email) {
       errors.email = "Email is required";
       isValid = false;
@@ -46,7 +46,7 @@ const AdminLogin = () => {
       isValid = false;
     }
 
-    // Password validation
+   
     if (!formData.password) {
       errors.password = "Password is required";
       isValid = false;
@@ -67,7 +67,7 @@ const AdminLogin = () => {
       await login({ ...formData, isAdmin: true });
       navigate("/admin/dashboard");
     } catch (error) {
-      // Error is handled by the AuthContext
+      
     }
   };
 
@@ -77,7 +77,7 @@ const AdminLogin = () => {
       ...prev,
       [name]: value,
     }));
-    // Clear error when user starts typing
+    
     if (formErrors[name as keyof typeof formErrors]) {
       setFormErrors((prev) => ({
         ...prev,

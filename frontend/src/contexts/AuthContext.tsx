@@ -24,24 +24,24 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({
 
   useEffect(() => {
     try {
-      // Check for stored auth data on mount
+      
       const token = localStorage.getItem("token");
       const userData = localStorage.getItem("user");
 
       if (token && userData) {
         const parsedUser = JSON.parse(userData);
-        // Validate the parsed user data has required fields
+        
         if (parsedUser && typeof parsedUser === "object" && parsedUser.id && parsedUser.username) {
           setIsAuthenticated(true);
           setUser(parsedUser);
         } else {
-          // Invalid user data, clear storage
+          
           localStorage.removeItem("token");
           localStorage.removeItem("user");
         }
       }
     } catch (error) {
-      // Handle invalid JSON in localStorage
+      
       console.error("Error parsing stored user data:", error);
       localStorage.removeItem("token");
       localStorage.removeItem("user");
