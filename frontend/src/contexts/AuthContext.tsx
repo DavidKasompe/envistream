@@ -30,8 +30,8 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({
 
       if (token && userData) {
         const parsedUser = JSON.parse(userData);
-        
-        if (parsedUser && typeof parsedUser === "object" && parsedUser.id && parsedUser.username) {
+
+        if (parsedUser && typeof parsedUser === "object" && parsedUser.id && parsedUser.username && parsedUser.email && parsedUser.role) {
           setIsAuthenticated(true);
           setUser(parsedUser);
         } else {
